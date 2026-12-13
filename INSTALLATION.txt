@@ -1,0 +1,11 @@
+AgriExpert - Installation
+
+Prérequis : Python et SWI-Prolog installés.
+Depuis le dossier du projet, dans PowerShell :
+
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python app.py
+
+Ouvrir http://127.0.0.1:5000 dans le navigateur.
